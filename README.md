@@ -1,56 +1,15 @@
 # Mateusz Majos
 
-I am a student at **Wrocław University of Science and Technology (PWr)** in Wrocław, Poland, finishing my Bachelor’s degree in Informatics.  
-I focus on building **reliable backend systems** and **full-stack web applications**.
+Python developer at Nokia and MSc student in Applied Computer Science at Wrocław University of Science and Technology. I build backend services and tools, with an interest in reliable job processing, databases, and automation.
 
----
+## Selected projects
 
-## Profile
+**[Distributed Cloud Scheduler](https://github.com/Erem32/Distributed-Cloud-Scheduler)** — A Python backend for durable scheduled and immediate jobs. Uses PostgreSQL transactions, concurrent workers, retry handling, and integration tests against PostgreSQL.
 
-- Bachelor’s student in Informatics (graduating soon)
-- Interested in **backend engineering**, **distributed systems**, and **scalable APIs**
-- Experience building production-style projects using modern web technologies
-- Comfortable working in Linux-based development environments
+**[Crypto Portfolio Simulator](https://github.com/Erem32/crypto-portfolio)** — A simulated trading application with FastAPI, PostgreSQL, and React. Includes authenticated APIs, transaction history, and cached market data.
 
----
+## Technologies
 
-## Technical Skills
+Python · FastAPI · PostgreSQL · SQLAlchemy · pytest · Docker · Linux
 
-**Languages**
-- Python
-- JavaScript / TypeScript
-- SQL
-
-**Backend**
-- FastAPI
-- REST APIs
-- WebSockets
-- Authentication & authorization
-
-**Frontend**
-- React
-- Tailwind CSS
-- HTML / CSS
-
-**Infrastructure & Tools**
-- Git / GitHub
-- Docker (basics)
-- PostgreSQL
-
-
----
-
-## Selected Projects
-
-| Project | Description | Repository |
-|---|---|---|
-| **Forkify** | Recipe search application using JavaScript (MVC, async data fetching) | https://github.com/Erem32/Forkify |
-| **Bingo App** | Team project: full-stack application with React frontend and FastAPI backend | https://github.com/Erem32/ProjektZespolowy |
-| **Chat Service** | Real-time chat service using WebSockets | https://github.com/Erem32/ChatService |
-| **Crypto Portfolio** | Full-stack crypto portfolio simulator and tracker | https://github.com/Erem32/crypto-portfolio |
-
----
-
-## Contact
-
-- Email: mateusz.majos133@gmail.com
+[Portfolio](https://portfolio-website-rose-one-85.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mateusz-majos-229299371/) · [Email](mailto:mateusz.majos133@gmail.com)
